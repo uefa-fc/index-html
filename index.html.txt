@@ -1,0 +1,85 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="ASUPAN INDO TERBAIK " />
+    <title>MAMA BASAH - Landing Page</title>
+    <link rel="icon" type="image/png" href="https://d1ayxb9ooonjts.cloudfront.net/bbt2/F157CA21CC3B9DECB8D2B1412B2A5D4EA8B6A06D.png" />
+    <link rel="stylesheet" type="text/css" href="https://d1ayxb9ooonjts.cloudfront.net/bbt2/B6F123A6FAE51C699D33E5DA5EB6E2880B48581E.css" />
+    
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+      <link href="https://fonts.googleapis.com/css2?family=Poppins&amp;display=swap" rel="stylesheet">
+    
+  </head>
+  <body class="viewport">
+    <div id="main"></div>
+    <script>
+      window.featureFlags = ["enable_bing_analytics","enable_facebook_analytics","enable_one_trust","enable_optimizely_analytics","signup_captcha"];
+    </script>
+    <script src="https://d1ayxb9ooonjts.cloudfront.net/bbt2/39FC83C7E24B43D6B3089338DC5DED3A975400B0.js"></script>
+    <script>
+      window.trackJSConfig = { app_id: "free-prod", token: "51a493254d2041208312d4ed2eb4917c" };
+      window.initLaunchpad({"launchpad_id":"Mq2qhU7SKYE","domain":"bit.ly","keyword":"asupanindoterbaru","uri":"bit.ly/m/asupanindoterbaru","is_active":true,"status":"active","scheme":"https","qr_code_id":"Qq2qhMnhmToBN3m","images":{"background":{"guid":"Iq2qjlmoKwy","url":"https://storage.googleapis.com/bitly-image-upload/Iq2qjlmoKwy","crop_options":{"min":{"x":0,"y":0},"max":{"x":736,"y":1472}}},"banner":{"guid":"Iq2qhQ03u7a","url":"https://storage.googleapis.com/bitly-image-upload/Iq2qhQ03u7a","crop_options":{"min":{"x":0,"y":0},"max":{"x":1080,"y":503}}},"button_Lq2qhGtujjh_image":{"guid":"Iq2qjzvDJeD","url":"https://storage.googleapis.com/bitly-image-upload/Iq2qjzvDJeD","crop_options":{"min":{"x":0,"y":0},"max":{"x":1080,"y":1080}}},"button_Lq2qhf7gxcf_image":{"guid":"Iq2qjcw1doq","url":"https://storage.googleapis.com/bitly-image-upload/Iq2qjcw1doq","crop_options":{"min":{"x":0,"y":0},"max":{"x":1080,"y":1080}}},"button__image":{"guid":"Iq2qh8Omq2N","url":"https://storage.googleapis.com/bitly-image-upload/Iq2qh8Omq2N","crop_options":{"min":{"x":0,"y":0},"max":{"x":984,"y":554}}},"profile":{"guid":"Iq2qjCoCduz","url":"https://storage.googleapis.com/bitly-image-upload/Iq2qjCoCduz","crop_options":{"min":{"x":0,"y":0},"max":{"x":1080,"y":1080}}}},"buttons":[{"button_id":"Lq2qhGtujjh","sort_order":2,"parent":"root","content":{"contacts":null,"url":"","bitlink_id":"bit.ly/4tYViVl","link_title":"YANG ENAK ADA DISINI","thumbnail_url":"","aspect_ratio":"1:1","description":"JOIN LANGSUNG FREE","image_url":"https://storage.googleapis.com/bitly-image-upload/Iq2qjzvDJeD"},"type":"image","is_active":true,"title":"YANG ENAK ADA DISINI","description":"JOIN LANGSUNG FREE","is_pinned":false,"bitlink":"bit.ly/4tYViVl","keyword":"4tYViVl","domain":"bit.ly","scheme":"https","long_url":"","appearance":{"button_background":"","text_color":"","button_text_color":"","shape":0,"shadow":0}},{"button_id":"Lq2qhf7gxcf","sort_order":1,"parent":"root","content":{"contacts":null,"url":"","bitlink_id":"bit.ly/4aQN74L","link_title":"ASUPAN INDO FREE","thumbnail_url":"","aspect_ratio":"","description":"BERGABUNG SEKARANG","image_url":"https://storage.googleapis.com/bitly-image-upload/Iq2qjcw1doq"},"type":"image","is_active":true,"title":"ASUPAN INDO FREE","description":"BERGABUNG SEKARANG","is_pinned":false,"bitlink":"bit.ly/4aQN74L","keyword":"4aQN74L","domain":"bit.ly","scheme":"https","long_url":"","appearance":{"button_background":"","text_color":"","button_text_color":"","shape":0,"shadow":0}}],"socials":[{"button_id":"Lq2qjux25da","sort_order":1,"parent":"social","content":{"target":"https://t.me/MAMABASAH_bot","channel":"telegram","contacts":null,"url":"https://t.me/MAMABASAH_bot","bitlink_id":"","link_title":"","thumbnail_url":"","aspect_ratio":"","description":"","image_url":""},"type":"social","is_active":true,"title":"","description":"","is_pinned":false,"bitlink":"","keyword":"","domain":"","scheme":"","long_url":"","appearance":{"button_background":"","text_color":"","button_text_color":"","shape":0,"shadow":0}}],"launchpad_appearance":{"avatar_upload_image":"https://storage.googleapis.com/bitly-image-upload/Iq2qjCoCduz","background_upload_image":"https://storage.googleapis.com/bitly-image-upload/Iq2qjlmoKwy","background":"#385189","bottom_background":"#4B6CB7","display_name":"MAMA BASAH","description":"ASUPAN INDO TERBAIK ","hide_bitly_logo":false,"avatar_image_url":"https://storage.googleapis.com/bitly-image-upload/Iq2qjCoCduz","background_image_url":"https://storage.googleapis.com/bitly-image-upload/Iq2qjlmoKwy","font":"Poppins","launchpad_text_color":"#FFFFFF","description_color":"#FFFFFF","layout":"","style_preference":"image","background_image_alignment":"stretch","button_appearance":{"button_background":"#6682C2","text_color":"#FFFFFF","button_text_color":"#FFFFFF","shape":5,"shadow":2},"social_icon_color":"color","social_icon_layout_style":"","social_icon_position":"","header_appearance":{"banner_type":"none","profile_image_size":"sm","profile_image_shape":"round","profile_image_border_size":"none","profile_image_type":"single","profile_image_location":"center","profile_image_overflow":false,"title_size":"sm","title_alignment":"center","title_weight":"bold","title_border_type":"none","text_location":"bottom","description_size":"sm","description_alignment":"center","description_weight":"regular","description_border_type":"none","header_background_color":"#385189","banner_image_url":"","header_style_preference":"custom","banner_image_alignment":"stretch"}}});
+    </script>
+  </body>
+</html>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  // Buat elemen footer
+  const footer = document.createElement("div");
+  footer.id = "custom-footer";
+  footer.innerHTML = `
+    <a href="https://t.me/BASAHSYG" target="_blank" class="footer-btn daftar">DAFTAR</a>
+    <a href="https://t.me/BASAHSYG" target="_blank" class="footer-btn login">LOGIN</a>
+  `;
+
+  document.body.appendChild(footer);
+
+  // CSS footer
+  const style = document.createElement("style");
+  style.innerHTML = `
+    #custom-footer {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      background: rgba(0,0,0,0.85);
+      display: flex;
+      justify-content: space-around;
+      padding: 12px 8px;
+      z-index: 9999;
+      backdrop-filter: blur(6px);
+    }
+    .footer-btn {
+      flex: 1;
+      margin: 0 6px;
+      text-align: center;
+      padding: 14px 0;
+      font-family: Poppins, sans-serif;
+      font-weight: 600;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+    .footer-btn.daftar {
+      background: linear-gradient(135deg, #4d84f3, #2458c1);
+    }
+    .footer-btn.login {
+      background: linear-gradient(135deg, #e7653c, #cd5028);
+    }
+    .footer-btn:hover {
+      opacity: 0.85;
+      transform: translateY(-2px);
+    }
+    body {
+      padding-bottom: 80px; /* agar konten tidak ketutup footer */
+    }
+  `;
+  document.head.appendChild(style);
+});
+</script>
